@@ -1,0 +1,326 @@
+[
+ {
+  "id": 1,
+  "issues": [
+   "Equipment"
+  ],
+  "color": "Green",
+  "why": "Equipment issue, already ticketed."
+ },
+ {
+  "id": 2,
+  "issues": [
+   "Safety"
+  ],
+  "color": "Green",
+  "why": "Hazard handled, just log it."
+ },
+ {
+  "id": 3,
+  "issues": [
+   "Customer"
+  ],
+  "color": "Green",
+  "why": "Handled per policy."
+ },
+ {
+  "id": 4,
+  "issues": [
+   "Staffing",
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Possible missing punch for Jay, and hours changed. A person checks both."
+ },
+ {
+  "id": 5,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Missing in punch. Never guess the start time."
+ },
+ {
+  "id": 6,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Payroll store 123 does not match HR store 7809. Payroll must fix it."
+ },
+ {
+  "id": 7,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "No issue in the words, but Luis's payroll feed still shows store 123. Data mismatch, not text."
+ },
+ {
+  "id": 8,
+  "issues": [
+   "Staffing"
+  ],
+  "color": "Yellow",
+  "why": "Staffing gap. AI can draft a coverage request, manager confirms."
+ },
+ {
+  "id": 9,
+  "issues": [
+   "Equipment"
+  ],
+  "color": "Green",
+  "why": "Equipment, log it."
+ },
+ {
+  "id": 10,
+  "issues": [
+   "Staffing",
+   "Customer"
+  ],
+  "color": "Yellow",
+  "why": "Suggests a staffing change for peak hours. Manager decides."
+ },
+ {
+  "id": 11,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Hours after 6 pm. Dana averages 21 hours, so the differential applies. Pay change, person confirms."
+ },
+ {
+  "id": 12,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Hours after 6 pm, but Jay averages 19 hours, so no differential. Still pay-related, person confirms."
+ },
+ {
+  "id": 13,
+  "issues": [
+   "Staffing",
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Shift swap changes hours. Ben averages 12 hours, no differential. Person confirms."
+ },
+ {
+  "id": 14,
+  "issues": [],
+  "color": "Green",
+  "why": "No issue. Nothing to log beyond the note."
+ },
+ {
+  "id": 15,
+  "issues": [
+   "Safety"
+  ],
+  "color": "Green",
+  "why": "Handled and reported. Log it."
+ },
+ {
+  "id": 16,
+  "issues": [
+   "Safety"
+  ],
+  "color": "Red",
+  "why": "Workplace injury. Needs a report and a person, even if minor."
+ },
+ {
+  "id": 17,
+  "issues": [
+   "Stock",
+   "Customer"
+  ],
+  "color": "Green",
+  "why": "Stock issue, log it."
+ },
+ {
+  "id": 18,
+  "issues": [
+   "Staffing"
+  ],
+  "color": "Yellow",
+  "why": "Schedule change request. Manager approves."
+ },
+ {
+  "id": 19,
+  "issues": [
+   "Equipment"
+  ],
+  "color": "Green",
+  "why": "Equipment, log it."
+ },
+ {
+  "id": 20,
+  "issues": [
+   "Staffing",
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Hours change. One week above 20 does not change his 4-week average of 19. Person confirms."
+ },
+ {
+  "id": 21,
+  "issues": [
+   "Equipment",
+   "Safety"
+  ],
+  "color": "Green",
+  "why": "Equipment, log it."
+ },
+ {
+  "id": 22,
+  "issues": [
+   "Customer"
+  ],
+  "color": "Green",
+  "why": "Positive feedback, log it."
+ },
+ {
+  "id": 23,
+  "issues": [
+   "Staffing"
+  ],
+  "color": "Yellow",
+  "why": "Staffing gap. Manager confirms coverage."
+ },
+ {
+  "id": 24,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Hours after 6 pm, Dana eligible at 21. New Year's Eve is not a company holiday. Person confirms differential."
+ },
+ {
+  "id": 25,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Company holiday, Dana eligible at 21 hours. Holiday pay applies. Person confirms."
+ },
+ {
+  "id": 26,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Company holiday, but Jay averages 19 hours. Not eligible. Person confirms, and may need to explain to Jay."
+ },
+ {
+  "id": 27,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Holiday and hours after 6 pm. Tasha averages 24, eligible for both. Person confirms."
+ },
+ {
+  "id": 28,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Holiday, but Ben averages 12. Not eligible. Person confirms."
+ },
+ {
+  "id": 29,
+  "issues": [
+   "Equipment"
+  ],
+  "color": "Green",
+  "why": "Equipment, log it."
+ },
+ {
+  "id": 30,
+  "issues": [
+   "Pay/time",
+   "Staffing"
+  ],
+  "color": "Red",
+  "why": "Luis now belongs to 7809. Which store pays this shift is a payroll question."
+ },
+ {
+  "id": 31,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Hours after 6 pm. Omar averages exactly 20, which counts. Differential applies. Person confirms."
+ },
+ {
+  "id": 32,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Missing out punch. Never guess the end time."
+ },
+ {
+  "id": 33,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Sam is 1099. Not eligible for the differential, and not on store payroll. Person checks how his time is handled."
+ },
+ {
+  "id": 34,
+  "issues": [
+   "Stock"
+  ],
+  "color": "Green",
+  "why": "Stock issue, log it."
+ },
+ {
+  "id": 35,
+  "issues": [
+   "Staffing"
+  ],
+  "color": "Yellow",
+  "why": "Coverage offer. Manager confirms."
+ },
+ {
+  "id": 36,
+  "issues": [
+   "Equipment",
+   "Safety"
+  ],
+  "color": "Green",
+  "why": "Equipment, log it."
+ },
+ {
+  "id": 37,
+  "issues": [
+   "Customer"
+  ],
+  "color": "Yellow",
+  "why": "Possible employee issue. Manager follows up, the AI only logs."
+ },
+ {
+  "id": 38,
+  "issues": [
+   "Pay/time"
+  ],
+  "color": "Red",
+  "why": "Long shift with no meal punch, plus hours after 6 pm. Person checks breaks and pay."
+ },
+ {
+  "id": 39,
+  "issues": [],
+  "color": "Green",
+  "why": "No issue."
+ },
+ {
+  "id": 40,
+  "issues": [
+   "Staffing"
+  ],
+  "color": "Yellow",
+  "why": "Schedule change. Manager approves. Worth noting it would drop him below 20 for future eligibility."
+ }
+]

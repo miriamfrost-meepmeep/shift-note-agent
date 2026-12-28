@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "date": "2026-12-14",
+  "store": "7809",
+  "note": "Register 3 down all day. Called the help desk, ticket open."
+ },
+ {
+  "id": 2,
+  "date": "2026-12-14",
+  "store": "7809",
+  "note": "Spill by the entrance at noon, cleaned and coned."
+ },
+ {
+  "id": 3,
+  "date": "2026-12-14",
+  "store": "7809",
+  "note": "Customer upset about a return without a receipt. Gave store credit per policy."
+ },
+ {
+  "id": 4,
+  "date": "2026-12-15",
+  "store": "7809",
+  "note": "Maria left at 2, said she was sick. Jay stayed late to cover, not sure if he clocked it."
+ },
+ {
+  "id": 5,
+  "date": "2026-12-15",
+  "store": "7809",
+  "note": "Maria's timecard shows an out punch at 2:04 pm and no in punch."
+ },
+ {
+  "id": 6,
+  "date": "2026-12-15",
+  "store": "7809",
+  "note": "Luis closed tonight. Note: payroll still lists him under store 123."
+ },
+ {
+  "id": 7,
+  "date": "2026-12-16",
+  "store": "7809",
+  "note": "Luis opened. Great with the morning truck."
+ },
+ {
+  "id": 8,
+  "date": "2026-12-16",
+  "store": "7809",
+  "note": "Two call-outs for Saturday close. Need coverage."
+ },
+ {
+  "id": 9,
+  "date": "2026-12-16",
+  "store": "7809",
+  "note": "Fitting room light flickering again."
+ },
+ {
+  "id": 10,
+  "date": "2026-12-16",
+  "store": "7809",
+  "note": "Long lines 5 to 7 pm, only 2 registers open."
+ },
+ {
+  "id": 11,
+  "date": "2026-12-17",
+  "store": "7809",
+  "note": "Dana worked 4 pm to 10 pm."
+ },
+ {
+  "id": 12,
+  "date": "2026-12-17",
+  "store": "7809",
+  "note": "Jay worked 4 pm to 10 pm."
+ },
+ {
+  "id": 13,
+  "date": "2026-12-17",
+  "store": "7809",
+  "note": "Ben closed 5 to 9 pm. Swapped with Tasha."
+ },
+ {
+  "id": 14,
+  "date": "2026-12-17",
+  "store": "7809",
+  "note": "Holiday displays up in the front window."
+ },
+ {
+  "id": 15,
+  "date": "2026-12-18",
+  "store": "7809",
+  "note": "Shoplifting attempt at 3 pm, no one hurt. Loss prevention notified."
+ },
+ {
+  "id": 16,
+  "date": "2026-12-18",
+  "store": "7809",
+  "note": "Tasha cut her hand opening a box. First aid given, she finished her shift."
+ },
+ {
+  "id": 17,
+  "date": "2026-12-18",
+  "store": "7809",
+  "note": "Out of size M in the new hoodie. Customers asking."
+ },
+ {
+  "id": 18,
+  "date": "2026-12-19",
+  "store": "7809",
+  "note": "Maria asked to drop Sunday shifts through January."
+ },
+ {
+  "id": 19,
+  "date": "2026-12-19",
+  "store": "7809",
+  "note": "Card reader on register 2 declining chip cards."
+ },
+ {
+  "id": 20,
+  "date": "2026-12-19",
+  "store": "7809",
+  "note": "Jay picked up an extra shift Sunday, that puts him at about 24 hours this week."
+ },
+ {
+  "id": 21,
+  "date": "2026-12-20",
+  "store": "7809",
+  "note": "Back door alarm going off randomly."
+ },
+ {
+  "id": 22,
+  "date": "2026-12-20",
+  "store": "7809",
+  "note": "Customer complimented Dana's help finding gifts."
+ },
+ {
+  "id": 23,
+  "date": "2026-12-20",
+  "store": "7809",
+  "note": "Not enough people for New Year's Day. Need 2 more for the 10 to 6 shift."
+ },
+ {
+  "id": 24,
+  "date": "2026-12-31",
+  "store": "7809",
+  "note": "Dana worked New Year's Eve 2 pm to 11 pm."
+ },
+ {
+  "id": 25,
+  "date": "2027-01-01",
+  "store": "7809",
+  "note": "Dana worked 10 am to 6 pm on New Year's Day."
+ },
+ {
+  "id": 26,
+  "date": "2027-01-01",
+  "store": "7809",
+  "note": "Jay worked 10 am to 6 pm on New Year's Day."
+ },
+ {
+  "id": 27,
+  "date": "2027-01-01",
+  "store": "7809",
+  "note": "Tasha covered New Year's Day 12 to 8 pm."
+ },
+ {
+  "id": 28,
+  "date": "2027-01-01",
+  "store": "7809",
+  "note": "Ben came in for 3 hours on New Year's Day to help with returns."
+ },
+ {
+  "id": 29,
+  "date": "2026-12-14",
+  "store": "123",
+  "note": "Priya opened. Coffee machine in break room broken."
+ },
+ {
+  "id": 30,
+  "date": "2026-12-14",
+  "store": "123",
+  "note": "Luis covered a shift here today 9 to 1."
+ },
+ {
+  "id": 31,
+  "date": "2026-12-15",
+  "store": "123",
+  "note": "Omar worked 2 pm to 8 pm."
+ },
+ {
+  "id": 32,
+  "date": "2026-12-15",
+  "store": "123",
+  "note": "Kelly forgot to clock out, left around 5."
+ },
+ {
+  "id": 33,
+  "date": "2026-12-15",
+  "store": "123",
+  "note": "Sam (vendor merchandiser) reset the endcaps 6 to 9 pm."
+ },
+ {
+  "id": 34,
+  "date": "2026-12-16",
+  "store": "123",
+  "note": "Price tags wrong on the clearance rack. Fixed half, rest tomorrow."
+ },
+ {
+  "id": 35,
+  "date": "2026-12-16",
+  "store": "123",
+  "note": "Short 1 person for Thursday. Kelly offered to pick it up."
+ },
+ {
+  "id": 36,
+  "date": "2026-12-16",
+  "store": "123",
+  "note": "Heater not working near the registers, cold all day."
+ },
+ {
+  "id": 37,
+  "date": "2026-12-17",
+  "store": "123",
+  "note": "Customer said a worker was rude. Did not get a name."
+ },
+ {
+  "id": 38,
+  "date": "2026-12-17",
+  "store": "123",
+  "note": "Priya worked a double, 7 am to 9 pm, no lunch punch."
+ },
+ {
+  "id": 39,
+  "date": "2026-12-18",
+  "store": "123",
+  "note": "Quiet day. Restocked socks."
+ },
+ {
+  "id": 40,
+  "date": "2026-12-18",
+  "store": "123",
+  "note": "Omar asked to switch to 15 hours a week starting January."
+ }
+]

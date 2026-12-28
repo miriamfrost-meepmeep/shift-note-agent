@@ -1,0 +1,73 @@
+[
+ {
+  "worker": "Maria Lopez",
+  "hr_store": "7809",
+  "payroll_store": "7809",
+  "type": "W-2 part-time",
+  "avg_hours": 32
+ },
+ {
+  "worker": "Jay Patel",
+  "hr_store": "7809",
+  "payroll_store": "7809",
+  "type": "W-2 part-time",
+  "avg_hours": 19
+ },
+ {
+  "worker": "Dana Kim",
+  "hr_store": "7809",
+  "payroll_store": "7809",
+  "type": "W-2 part-time",
+  "avg_hours": 21
+ },
+ {
+  "worker": "Luis Ortiz",
+  "hr_store": "7809",
+  "payroll_store": "123",
+  "type": "W-2 full-time",
+  "avg_hours": 38,
+  "note": "Transferred from 123 to 7809 on Dec 1"
+ },
+ {
+  "worker": "Tasha Green",
+  "hr_store": "7809",
+  "payroll_store": "7809",
+  "type": "W-2 seasonal",
+  "avg_hours": 24
+ },
+ {
+  "worker": "Ben Carter",
+  "hr_store": "7809",
+  "payroll_store": "7809",
+  "type": "W-2 part-time",
+  "avg_hours": 12
+ },
+ {
+  "worker": "Priya Shah",
+  "hr_store": "123",
+  "payroll_store": "123",
+  "type": "W-2 full-time",
+  "avg_hours": 40
+ },
+ {
+  "worker": "Omar Haddad",
+  "hr_store": "123",
+  "payroll_store": "123",
+  "type": "W-2 part-time",
+  "avg_hours": 20
+ },
+ {
+  "worker": "Kelly Ruiz",
+  "hr_store": "123",
+  "payroll_store": "123",
+  "type": "W-2 seasonal",
+  "avg_hours": 16
+ },
+ {
+  "worker": "Sam Lee",
+  "hr_store": "123",
+  "payroll_store": "123",
+  "type": "1099 merchandiser",
+  "avg_hours": 10
+ }
+]
