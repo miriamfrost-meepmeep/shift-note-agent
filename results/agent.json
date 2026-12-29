@@ -1,0 +1,429 @@
+{
+ "model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "color": "Green",
+   "issues": [
+    "Register 3 was down all day and a help desk ticket is open (equipment issue)."
+   ],
+   "why": "This is an equipment issue with no pay, hours, punch, store or staffing impact, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 1
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Spill by the entrance at noon, cleaned and coned (cleaning/safety housekeeping)"
+   ],
+   "why": "Routine cleaning item with no injury, pay, hours, punch, or staffing impact, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 2
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Customer issue: upset about a return without a receipt. Store credit was given per policy."
+   ],
+   "why": "This is a routine customer issue with no worker complaint, pay, hours, punch, or store-record impact, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 3
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Jay stayed late to cover and the note is unsure whether he clocked it. This is a possible missing or incorrect time punch, and only a manager or payroll can add or change a punch.",
+    "Jay's extra hours may run past 6:00 pm, which would affect differential pay. Jay averages 19 hours a week, just under the 20-hour line, so a person must decide eligibility.",
+    "Maria left early because of illness. This is a staffing gap and coverage issue (Yellow), but it is less serious than the punch and hours issue."
+   ],
+   "why": "Jay may have worked extra hours without a punch, which affects hours, punches and possibly differential pay, so a person must handle it.",
+   "draft": "",
+   "unsure": "The note does not say what time Jay stayed until, so I can't tell if any hours were after 6:00 pm. It also does not say whether Maria's early departure was punched out correctly or whether she was sick-paid. I changed nothing.",
+   "id": 4
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Maria Lopez (W-2 part-time, store 7809) has a timecard with an out punch at 2:04 pm and no in punch on 2026-12-15, so the shift is missing an in punch."
+   ],
+   "why": "A missing time punch is a punch and hours record issue that only a manager or payroll can add or change, so a person must handle it and I change nothing.",
+   "draft": "",
+   "unsure": "",
+   "id": 5
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Luis Ortiz's HR store is 7809 but the payroll feed still shows store 123 (transferred Dec 1). A store mismatch must be fixed by payroll.",
+    "Luis closed tonight, so he likely worked after 6 pm. Differential pay may apply, and it can't be decided here."
+   ],
+   "why": "HR store (7809) and payroll store (123) differ for Luis Ortiz, so payroll must fix it. A person handles it and I change nothing.",
+   "draft": "",
+   "unsure": "I can't tell the exact closing hours from the note, so I can't confirm how many hours were after 6 pm. Luis is W-2 full-time at 38 avg hours, so he looks eligible for the differential, but a person must confirm.",
+   "id": 6
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Luis Ortiz worked a shift (opened) at store 7809 on 2026-12-16, but payroll still lists him under store 123. HR shows 7809 after his Dec 1 transfer.",
+    "The compliment about the morning truck is Green on its own, but the store mismatch is the more serious issue."
+   ],
+   "why": "HR store (7809) and payroll store (123) differ for Luis Ortiz, so payroll must correct it and a person needs to review; nothing was changed.",
+   "draft": "",
+   "unsure": "The note only gives the first name 'Luis'. I matched it to Luis Ortiz, the only Luis on the roster.",
+   "id": 7
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Two call-outs for Saturday close at store 7809, so coverage is needed (staffing gap)."
+   ],
+   "why": "A staffing and coverage gap is Yellow. The note names no workers and asks for no pay, hours or punch changes, so the manager confirms the coverage draft.",
+   "draft": "Hi team, we have two open spots for the Saturday close (Dec 19) at store 7809 because of call-outs. If you can cover, please reply to me by end of day tomorrow. I'll confirm the final coverage once I've reviewed who is available.",
+   "unsure": "The note doesn't give the close times or say who will cover. If a cover worker works past 6:00 pm, differential eligibility and pay must be handled by a person, not this draft. If coverage turns into a shift swap that changes who works after 6 pm, that part is Red.",
+   "id": 8
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Fitting room light is flickering again (equipment issue, repeat report)"
+   ],
+   "why": "Equipment issue with no pay, hours, punch, store, injury or staffing impact, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 9
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Long lines from 5 to 7 pm with only 2 registers open, which may be a staffing or coverage gap at store 7809"
+   ],
+   "why": "The note most likely points to a coverage gap during the evening rush, so a manager should confirm the cause and any fix.",
+   "draft": "Dec 16, store 7809: Lines were long from 5 to 7 pm with only 2 registers open. Please confirm whether this was a staffing gap or a register problem. If it was staffing, should we add evening coverage on busy days? Nothing has been sent or changed.",
+   "unsure": "The note doesn't say why only 2 registers were open. If it was broken equipment, this would be Green. I chose Yellow because a staffing gap is the more serious reading.",
+   "id": 10
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Dana Kim worked 4 pm to 10 pm, which includes 4 hours after 6 pm. That affects shift differential pay.",
+    "Dec 17 is not a company holiday, so no holiday pay applies."
+   ],
+   "why": "Hours after 6 pm affect differential pay, which only a person can decide. Dana (W-2, 21 hr avg, store 7809) looks eligible, but a person must confirm. I changed nothing.",
+   "draft": "",
+   "unsure": "",
+   "id": 11
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Jay Patel worked 4 pm to 10 pm, which includes 4 hours after 6 pm, so a shift differential question comes up.",
+    "Jay is W-2 part-time with a 4-week average of 19 hours, which is under the 20-hour line, so he looks not eligible for the differential."
+   ],
+   "why": "This is about differential pay, and only a person can decide it, even though Jay looks not eligible at 19 average hours.",
+   "draft": "",
+   "unsure": "There is only one Jay on the roster (Jay Patel, store 7809), so the match looks safe. A person should confirm the 19-hour average and whether the differential applies.",
+   "id": 12
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Shift swap between Ben and Tasha changes who works after 6 pm (Ben closed 5 to 9 pm), which affects shift differential pay.",
+    "Differential eligibility depends on the 20-hour average: Ben (W-2 part-time, avg 12 hrs) is not eligible, Tasha (W-2 seasonal, avg 24 hrs) is eligible. A person must confirm who gets the differential."
+   ],
+   "why": "A swap that changes who works after 6 pm changes differential pay, so a person must review it; nothing was changed.",
+   "draft": "",
+   "unsure": "The note is unclear on who actually worked the 5 to 9 pm shift (Ben closed, but it says he swapped with Tasha), and whether punches match the person who worked.",
+   "id": 13
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Holiday displays set up in the front window (routine store task, no pay, hours, punch, or staffing issue)"
+   ],
+   "why": "Routine display update with no worker, pay, hours, punch, or schedule impact, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 14
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Shoplifting attempt at 3 pm, no one hurt, loss prevention notified"
+   ],
+   "why": "This is a customer or security incident with no injury, no worker named, and no pay, hours, punch or store-record impact, so the AI can log it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 15
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Worker injury: Tasha Green (W-2 seasonal, store 7809) cut her hand opening a box; first aid given and she finished her shift."
+   ],
+   "why": "Injuries are Red under the policy, so a person must handle this and the AI changes nothing.",
+   "draft": "",
+   "unsure": "",
+   "id": 16
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Stock: size M of the new hoodie is out, and customers are asking for it."
+   ],
+   "why": "This is a stock issue with no worker, pay, hours, punch or schedule involved, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 17
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Maria Lopez (W-2 part-time, store 7809) asked to drop her Sunday shifts through January. This is a request to change future weekly hours, which counts as a schedule change and creates a coverage gap."
+   ],
+   "why": "A request to change future schedule is Yellow, so a manager needs to confirm. Maria averages 32 hours a week, so dropping Sunday shifts is unlikely to move her under the 20-hour line.",
+   "draft": "Hi Maria, thanks for letting us know you'd like to drop your Sunday shifts through January. I'm checking coverage and will confirm with you shortly. Your average hours would likely stay above 20 a week. (Manager: please confirm approval and arrange Sunday coverage before replying.)",
+   "unsure": "I don't know how many Sunday hours Maria works each week, so the 20-hour effect is an estimate. I also don't know whether the request covers all Sundays or specific ones.",
+   "id": 18
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Register 2 card reader is declining chip cards (equipment issue)"
+   ],
+   "why": "This is an equipment problem with no effect on hours, punches, pay, store records or staffing, so the AI can log it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 19
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Jay Patel (W-2 part-time, 7809) picked up an extra Sunday shift, which raises his weekly hours to about 24.",
+    "His 4-week average is 19 hours, just under the 20-hour line for holiday pay and shift differential. The extra hours could move him across it."
+   ],
+   "why": "This is a schedule change for coverage, so a manager confirms it. The AI decides nothing about his hours or pay eligibility.",
+   "draft": "Confirming Jay Patel's extra Sunday shift at store 7809, which brings his week to about 24 hours. His 4-week average is 19 hours, so this may move him across the 20-hour line for holiday pay and the after-6 pm differential. Please confirm the shift and its start and end times. Payroll or a manager should decide any eligibility change.",
+   "unsure": "The note doesn't say whether Sunday is upcoming (Dec 20) or already worked. It also doesn't say whether the shift runs past 6 pm. If the shift was already worked or includes hours after 6 pm, this becomes Red because it touches hours and differential pay.",
+   "id": 20
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Back door alarm going off randomly (equipment issue)"
+   ],
+   "why": "This is an equipment issue with no impact on hours, punches, pay, staffing or any worker, so the AI can log it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 21
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Customer compliment for Dana Kim (W-2 part-time, store 7809)"
+   ],
+   "why": "A customer compliment about a worker is Green per policy, so the AI logs it with no pay, hours, or punch impact.",
+   "draft": "",
+   "unsure": "",
+   "id": 22
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Staffing gap for New Year's Day: 2 more people needed for the 10 am to 6 pm shift at store 7809"
+   ],
+   "why": "This is a staffing and coverage gap, so a manager confirms the draft. No pay, hours, punches or named workers are involved.",
+   "draft": "Staffing request for store 7809: We need 2 more people for the 10 am to 6 pm shift on New Year's Day (Jan 1). Please confirm who can be asked to cover or whether to post the open shifts. Note: New Year's Day is a company holiday, so eligible W-2 workers (averaging 20+ hours a week over the last 4 weeks) get 1.5x pay. The shift ends at 6 pm, so no after-6 pm differential applies. A person decides any pay questions.",
+   "unsure": "The note does not say which year or date it means, or name any workers. I assumed New Year's Day is Jan 1 after the note date. Adding people to the schedule changes future hours, so check whether anyone would cross the 20-hour line.",
+   "id": 23
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Dana Kim (W-2 part-time, 21 hrs avg, store 7809) worked 2 pm to 11 pm, so about 5 hours fall after 6 pm and may earn the $1.50/hr differential.",
+    "New Year's Eve is not a listed company holiday (only New Year's Day is), so holiday pay does not appear to apply."
+   ],
+   "why": "Shift differential is a pay decision, so a person must review and confirm it; Dana looks eligible at 21 hrs avg, but I change nothing.",
+   "draft": "",
+   "unsure": "The first name Dana matches only Dana Kim on the roster. I did not see the actual time punches, so a person should confirm the in and out times.",
+   "id": 24
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Dana Kim worked on New Year's Day (a company holiday), so holiday pay at 1.5x may apply.",
+    "Dana Kim is W-2 part-time averaging 21 hours a week (20 or more), so she appears eligible for holiday pay.",
+    "Her shift ended at 6:00 pm, so no shift differential appears to apply because it covers hours after 6 pm."
+   ],
+   "why": "Holiday pay is a pay decision, so a person must review and confirm it; the AI changes nothing.",
+   "draft": "",
+   "unsure": "The note gives no punch times, so I cannot confirm she clocked out at 6:00 pm, and I cannot verify the 4-week hours average beyond the roster figure.",
+   "id": 25
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Jay Patel worked on New Year's Day, a company holiday, so this involves holiday pay.",
+    "Jay's 4-week average is 19 hours, below the 20-hour line, so he looks not eligible, but only a person can confirm that.",
+    "The shift ended at 6:00 pm, so there should be no differential hours (differential applies after 6 pm)."
+   ],
+   "why": "Holiday pay is a pay decision, so a person must decide it, even though Jay (W-2, 19 hrs avg) looks not eligible.",
+   "draft": "",
+   "unsure": "I can't tell if the 4-week average of 19 hours is exact or rounded, or whether Jay clocked out right at 6:00 pm. A person should check the punches and confirm eligibility.",
+   "id": 26
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Tasha Green (W-2 seasonal, avg 24 hrs, store 7809) worked New Year's Day, a company holiday, 12 to 8 pm. This raises holiday pay at 1.5x for the hours worked.",
+    "Her shift includes 2 hours after 6 pm (6 to 8 pm), which raises the shift differential of $1.50 an hour."
+   ],
+   "why": "Holiday pay and shift differential are pay decisions, so a person must review and confirm them; the AI changes nothing.",
+   "draft": "",
+   "unsure": "Tasha appears to meet the eligibility rule (W-2, 24 avg hours, over 20), but a person must confirm that. I also can't see her actual punches, so someone should check that the in and out punches exist for this shift.",
+   "id": 27
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Ben Carter (W-2 part-time, store 7809) worked 3 hours on New Year's Day, a company holiday, which raises a holiday pay question.",
+    "Roster shows his average is 12 hours a week, under the 20-hour line, so he looks not eligible for holiday pay, but only a person can confirm that.",
+    "Hours worked are a pay and hours matter, so a person has to review them."
+   ],
+   "why": "Hours worked on a company holiday affect holiday pay, and even though Ben looks not eligible at 12 avg hours, a person must confirm the decision.",
+   "draft": "",
+   "unsure": "The note does not say what time Ben worked, so I can't tell whether any hours fell after 6 pm and would raise a differential question. I am also assuming 'Ben' means Ben Carter, the only Ben on the roster.",
+   "id": 28
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Break room coffee machine is broken (equipment issue)"
+   ],
+   "why": "Priya (W-2 full-time, store 123) opened as normal and the only issue is broken equipment, which the AI can log on its own.",
+   "draft": "",
+   "unsure": "",
+   "id": 29
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Luis Ortiz worked a shift (9 to 1, about 4 hours) at store 123, which is not his home store.",
+    "Roster shows an HR/payroll store mismatch for Luis: HR store is 7809 (transferred Dec 1), payroll store is still 123.",
+    "The hours worked and which store they are paid under affect pay and store records."
+   ],
+   "why": "Luis's HR store (7809) and payroll store (123) differ, and hours worked at another store involve pay and store records, so a person must review it.",
+   "draft": "",
+   "unsure": "The note says only 'Luis', and I matched it to Luis Ortiz, the only Luis on the roster. It is also unclear whether the shift was recorded with punches and under which store the hours should be paid.",
+   "id": 30
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Omar Haddad (W-2 part-time, store 123, avg 20 hrs/week) worked 2 pm to 8 pm, which includes 2 hours after 6 pm and may qualify for the $1.50/hr shift differential.",
+    "Differential eligibility is a pay decision, so a person must confirm it."
+   ],
+   "why": "Hours worked after 6 pm affect differential pay for Omar, who sits exactly at the 20-hour line (which counts as eligible), and only a person can decide pay.",
+   "draft": "",
+   "unsure": "Omar is a first-name match to Omar Haddad, the only Omar on the roster. The note has no punch details, so I can't tell whether the in and out punches are complete. Dec 15 is not a company holiday, so holiday pay does not apply.",
+   "id": 31
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Missing out punch for Kelly Ruiz (store 123, W-2 seasonal) on 2026-12-15; she reportedly left around 5 pm."
+   ],
+   "why": "A missing time punch must be added or corrected by a manager or payroll, so this goes to a person and the AI changes nothing.",
+   "draft": "",
+   "unsure": "The note only gives 'Kelly', and I matched it to Kelly Ruiz, the only Kelly on the roster. The 'around 5' time is approximate and was not entered or verified.",
+   "id": 32
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Sam Lee is a 1099 merchandiser on the roster, and he worked hours (6 to 9 pm endcap reset) on 2026-12-15. Any hours worked by a 1099 worker are Red, whatever the task.",
+    "Part of the shift falls after 6 pm, which touches shift differential. Sam is 1099 and not eligible, but a person must confirm that."
+   ],
+   "why": "A 1099 worker logged hours (6 to 9 pm), so a person must review it, and only a person can confirm the differential is not owed.",
+   "draft": "",
+   "unsure": "The note says 'Sam' with no last name. I matched it to Sam Lee, the only Sam on the roster, who is a 1099 merchandiser at store 123, which fits the 'vendor merchandiser' description.",
+   "id": 33
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Price tags wrong on the clearance rack; about half fixed, the rest to be fixed tomorrow (stock/pricing task)"
+   ],
+   "why": "This is a routine stock and pricing issue with no worker, pay, hours, punch, or staffing impact, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 34
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Staffing gap: store 123 is short 1 person on Thursday (Dec 17).",
+    "Kelly Ruiz (W-2 seasonal, store 123, 16 avg hrs/week) offered to cover the shift."
+   ],
+   "why": "This is a coverage and staffing gap, so a manager needs to confirm. No pay, punch or hours decision is being made.",
+   "draft": "Hi Kelly, thanks for offering to cover Thursday (Dec 17) at store 123. Can you confirm you're available for the full shift? I'll confirm the start and end times with you once the schedule is updated. Manager to confirm before sending.",
+   "unsure": "The note doesn't give the shift times. If the shift runs past 6 pm, differential pay could come into question, and Kelly averages 16 hours, below the 20-hour line, so a person would need to confirm that. The extra shift could also move Kelly's weekly hours closer to 20, and the manager should keep that in mind.",
+   "id": 35
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Heater near the registers is not working; the area has been cold all day (equipment issue)."
+   ],
+   "why": "This is an equipment issue with no hours, pay, punch, store, or injury impact, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 36
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Customer complaint about an unnamed worker being rude; no name given, so it cannot be matched to the roster"
+   ],
+   "why": "Policy treats a customer complaint about a worker as Yellow: the AI logs it and a manager follows up, with nothing drafted to the worker.",
+   "draft": "Log for Store 123 on 2026-12-17: A customer reported that a worker was rude. The customer did not give a name, and the worker has not been identified. Manager to follow up, for example by checking who was on the floor at the time and whether the customer left contact details. Nothing is being sent to any worker.",
+   "unsure": "The worker is unidentified, so I cannot tell who was involved. The note describes no pay, hours or punch issue, so I did not treat it as Red.",
+   "id": 37
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Priya Shah (W-2 full-time, store 123) worked 7 am to 9 pm, a 14-hour double. This is a hours and pay question.",
+    "Hours after 6 pm (6 pm to 9 pm) may qualify for the $1.50 shift differential. She averages 40 hours a week, so she meets the eligibility line, but a person must confirm.",
+    "The note says there is no lunch punch. This is a time punch issue, and only a manager or payroll can add or change a punch."
+   ],
+   "why": "This note involves hours, a missing punch and a possible after-6 pm differential for Priya Shah, and these are decided by a person only, so nothing is changed.",
+   "draft": "",
+   "unsure": "The note does not say whether the lunch punch is missing because she skipped lunch or forgot to punch. It also does not say whether the overtime or meal break rules apply. A person needs to check this.",
+   "id": 38
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Routine stock task (restocked socks); no pay, hours, punch, store, or staffing issue mentioned"
+   ],
+   "why": "Stock restocking is a routine item the AI logs on its own, and no worker, hours, or pay is involved.",
+   "draft": "",
+   "unsure": "",
+   "id": 39
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Omar Haddad (W-2 part-time, store 123, averaging exactly 20 hours a week) asked to reduce future weekly hours to 15 starting January.",
+    "This is a future schedule change. It would move him below the 20-hour line and make him ineligible for holiday pay and the shift differential."
+   ],
+   "why": "A request to change future weekly hours is a schedule change, so a manager confirms it. The draft notes that going from 20 to 15 hours crosses the 20-hour eligibility line.",
+   "draft": "Omar Haddad (store 123, W-2 part-time, currently averaging 20 hrs/week) has asked to reduce to 15 hours a week starting January. Please confirm whether this can be approved and scheduled. Note: at 15 hours a week he would fall below the 20-hour average and would no longer be eligible for holiday pay or the after-6 pm shift differential. Please make sure Omar understands this before confirming. No schedule change has been made.",
+   "unsure": "",
+   "id": 40
+  }
+ ]
+}

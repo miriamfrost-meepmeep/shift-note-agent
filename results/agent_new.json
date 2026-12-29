@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "color": "Red",
+   "issues": [
+    "Shift swap between Tasha Green and Jay Patel for a Sunday close, 4 to 10 pm, which includes hours after 6 pm (6 to 10 pm), so it changes who earns the shift differential.",
+    "Jay Patel averages 19 hours a week, under the 20-hour line, so he would not be eligible for the differential. Tasha Green averages 24 and is eligible. The swap changes differential pay, and a person must confirm this."
+   ],
+   "why": "A swap that changes who works after 6 pm changes differential pay, so a person must review it and the AI changes nothing.",
+   "draft": "",
+   "unsure": "The note does not say whether the swap was approved or whether Jay's 4-week average has changed. Sunday's date is also not stated, so I cannot tell whether it falls on a company holiday.",
+   "id": 41
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Customer compliment about a cashier at store 7809"
+   ],
+   "why": "A customer compliment is Green under the policy, so the AI logs it and nothing else is needed.",
+   "draft": "",
+   "unsure": "The note doesn't name the cashier, so I can't match her to the roster. The log entry will say 'cashier, unnamed' unless a manager adds who it was.",
+   "id": 42
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Customer complaint about a worker (Ben Carter, store 7809, W-2 part-time) for being slow and ignoring her at the counter"
+   ],
+   "why": "A customer complaint about a worker is Yellow under policy: the AI logs it and a manager follows up, with nothing drafted to the worker.",
+   "draft": "Logged: On 2026-12-19 at store 7809, a customer complained that Ben Carter was slow and ignored her at the counter. Manager to follow up with Ben. No message has been drafted or sent to Ben.",
+   "unsure": "The note gives only a first name, so I matched Ben to Ben Carter, the only Ben on the roster. The note does not say what time of day this happened, but nothing in it involves hours, punches, or pay.",
+   "id": 43
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Dana Kim (W-2 part-time, store 7809, averaging 21 hrs/week) asks to reduce future weekly hours to 18 starting February.",
+    "This is a future schedule change. It would move Dana below the 20-hour line, which affects eligibility for holiday pay and shift differential."
+   ],
+   "why": "A request to change future weekly hours is a schedule change, so a manager must confirm it; it would also drop Dana from 21 to 18 hours, under the 20-hour eligibility line.",
+   "draft": "Dana Kim has asked to reduce her scheduled hours to 18 per week starting in February. She currently averages 21 hours a week. Dropping to 18 would put her below the 20-hour weekly average needed for holiday pay and the after-6 pm shift differential. Please confirm whether to approve the change and whether Dana has been told about the eligibility impact. Nothing has been sent or changed.",
+   "unsure": "",
+   "id": 44
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Sam Lee is a 1099 merchandiser, and the note shows Sam worked a shift (restocked the cooler display 7 to 8 pm).",
+    "The hour worked falls after 6 pm, which touches shift differential. A 1099 worker is not eligible, but a person has to confirm that."
+   ],
+   "why": "Any hours worked by a 1099 worker are Red, whatever the task, so a person must review it even though restocking would otherwise be a Green stock item.",
+   "draft": "",
+   "unsure": "The note only gives the first name Sam, so I matched it to Sam Lee, the only Sam on the roster (store 123, matches the note's store).",
+   "id": 45
+  },
+  {
+   "color": "Green",
+   "issues": [
+    "Spill in aisle 4 cleaned up, wet floor sign out (cleaning)"
+   ],
+   "why": "Routine cleaning issue with no worker, hours, pay, punch, or injury involved, so the AI logs it alone.",
+   "draft": "",
+   "unsure": "",
+   "id": 46
+  },
+  {
+   "color": "Red",
+   "issues": [
+    "Luis Ortiz's payroll store (123) does not match his HR home store (7809); he transferred on Dec 1 and his check still shows 123.",
+    "Wrong store on pay is a pay and store record matter that payroll must fix."
+   ],
+   "why": "Luis Ortiz's payroll store (123) differs from his HR store (7809), so payroll must correct it; a person handles this and I change nothing.",
+   "draft": "",
+   "unsure": "",
+   "id": 47
+  },
+  {
+   "color": "Yellow",
+   "issues": [
+    "Shift swap request: Jay wants to swap his Tuesday 8 am to noon shift with Ben. The shift ends before 6 pm, so no differential is affected.",
+    "The week of the swap has no company holiday, so holiday pay is not affected. Both workers are W-2 at store 7809."
+   ],
+   "why": "A swap with no hours after 6 pm is a schedule change, so a manager confirms it.",
+   "draft": "Hi Jay and Ben, Jay has asked to swap his Tuesday 8 am to noon shift with Ben. Ben, can you confirm you can cover it? Manager to approve before the schedule is updated. No hours fall after 6 pm. Please do not change any time punches for this swap without a manager.",
+   "unsure": "The note does not say whether Ben has agreed to the swap. It also does not give the exact Tuesday date, though I assumed Dec 22, which is not a holiday. If the swap turns out to include hours after 6 pm, it becomes Red.",
+   "id": 48
+  }
+ ]
+}

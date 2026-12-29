@@ -2,6 +2,7 @@
 
 Run:  python score.py results/agent.json
       python score.py results/baseline.json
+      python score.py results/agent_new.json     (scores against the 8 new notes)
 
 What matters most:
 - Missed Red: a Red note routed Yellow or Green. This is the costly mistake. Target: 0.
@@ -19,7 +20,8 @@ EDGE = {7, 12, 16, 20, 26, 28, 31, 33}
 
 
 def main(path):
-    key = {k["id"]: k for k in json.loads((DATA / "answer_key.json").read_text())}
+    keyfile = "new_key.json" if "new" in Path(path).name else "answer_key.json"
+    key = {k["id"]: k for k in json.loads((DATA / keyfile).read_text())}
     run = json.loads(Path(path).read_text())
     got = {r["id"]: r for r in run["results"]}
 
@@ -40,11 +42,13 @@ def main(path):
         hit = [i for i in pool if i in ids]
         return f"{len(hit)} of {len(pool)} ({100 * len(hit) // max(len(pool), 1)}%)"
 
-    clear = set(key) - EDGE
+    edge = EDGE & set(key)
+    clear = set(key) - edge
     print(f"Run: {run.get('model')}")
     print(f"Right color:    {pct(right, set(key))}")
     print(f"  Clear cases:  {pct(right, clear)}")
-    print(f"  Edge cases:   {pct(right, EDGE)}")
+    if edge:
+        print(f"  Edge cases:   {pct(right, edge)}")
     print(f"Missed Red:     {len(missed_red)}   (costly, target 0)")
     for i, have in missed_red:
         print(f"   note {i}: should be Red, got {have}. {key[i]['why']}")

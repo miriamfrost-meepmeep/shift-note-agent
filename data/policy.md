@@ -16,3 +16,9 @@ Routing:
 - Green: the AI logs it alone (equipment, cleaning, customer issues, stock).
 - Yellow: the AI drafts, a manager confirms (staffing gaps, schedule changes, coverage).
 - Red: a person only (hours, punches, pay, holiday pay, differentials, wrong store, injuries). The AI explains why and changes nothing.
+
+Gray areas (added Dec 28 after the first test run):
+- A shift swap that changes who works after 6 pm is Red, because it changes differential pay. A swap with no hours after 6 pm is Yellow.
+- A request to change FUTURE weekly hours is a schedule change: Yellow. The draft notes if it would move the worker across the 20-hour line.
+- A customer complaint about a worker is Yellow. A manager follows up. The AI logs it and drafts nothing to the worker. A compliment is Green.
+- Match first names in a note to the roster. Any hours worked by a 1099 worker are Red, whatever the task was.
