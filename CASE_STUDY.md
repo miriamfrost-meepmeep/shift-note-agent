@@ -28,9 +28,12 @@ I wanted an agent that sorts every note, handles the routine ones, and sends any
 | --- | --- | --- | --- | --- |
 | Right color | 19 of 40 (47%) | 36 of 40 (90%) | 39 of 40 (97%) | 8 of 8 |
 | Missed Red (costly) | 13 | 2 | 1 | 0 |
+| Sent to a person, didn't need one (of 21) | 3 | 1 | 0 | 0 of 5 |
 | Edge cases right | 3 of 8 | 7 of 8 | 7 of 8 | n/a |
 
 The model was Claude Sonnet 5.5. Each run cost a few cents, an estimate from token counts.
+
+**Missing zero isn't enough on its own.** An agent that sends every note to a person would also miss zero. So I also counted notes it sent up that didn't need a person. In run 2 that was 0 of 21.
 
 **Keywords missed 13 of 19 Red notes.** Most of them had no warning words. "Dana worked 4 pm to 10 pm" looks routine until you check the roster and see she averages 21 hours, so the differential applies. The agent caught these because it reads the note against the roster and the policy.
 
